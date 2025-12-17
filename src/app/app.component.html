@@ -1,0 +1,398 @@
+
+
+<h1 class="text-center bg-info text-white mt-2 mb-4 p-2">{{ title }}</h1>
+
+<div class="container">
+  <div class="row">
+    <div class="col-12">
+      <table class="table table-bordered mb-4">
+        <thead bgcolor="lightgoldenrodyellow">
+          <tr>
+            <th>Sr.No</th>
+            <th>Bank Name</th>
+            <th>Branch</th>
+            <th>IFSC</th>
+            <th>City</th>
+            <th>Type</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let b of banks; let p = index">
+            <td>{{ p + 1 }}</td>
+            <td>{{ b.bankName}}</td>
+            <td>{{ b.branch}}</td>
+            <td>{{ b.ifsc }}</td>
+            <td>{{ b.city }}</td>
+            <td>{{ b.type}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>  
+      </table>
+      <table class="table table-bordered mb-4">
+        <thead bgcolor="lightseagreen">
+          <tr>
+            <th>Sr.No</th>
+            <th>Event Name</th>
+            <th>Date</th>
+            <th>Location</th>
+            <th>Organizer</th>
+            <th>Attendees</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let ev of events; let q = index">
+            <td>{{ q + 1 }}</td>
+            <td>{{ ev.eventName}}</td>
+            <td>{{ ev.date}}</td>
+            <td>{{ ev.location }}</td>
+            <td>{{ ev.organizer }}</td>
+            <td>{{ ev.attendees}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>    
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>  
+      </table>
+      <table class="table table-bordered mb-4">
+        <thead bgcolor="lightcyan">
+          <tr>
+            <th>Sr.No</th>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Level</th>
+            <th>Fees</th>
+            <th>Mode</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let c of courses; let r = index">
+            <td>{{ r + 1 }}</td>
+            <td>{{ c.courseName}}</td>
+            <td>{{ c.duration}}</td>
+            <td>{{ c.level }}</td>
+            <td>{{ c.fees }}</td>
+            <td>{{ c.mode}}</td>
+          </tr>
+      </table>
+    
+      <table class="table table-bordered mb-4">
+        <thead bgcolor="lightgray">
+          <tr>
+            <th>Sr.No</th>
+            <th>Brand</th>
+            <th>Model</th>
+            <th>Price</th>
+            <th>Storage</th>
+            <th>Camera</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let mo of mobiles; let s = index">
+            <td>{{ s + 1 }}</td>
+            <td>{{ mo.brand}}</td>
+            <td>{{ mo.model}}</td>
+            <td>{{ mo.price }}</td>
+            <td>{{ mo.storage }}</td>
+            <td>{{ mo.camera}}</td>
+          </tr>
+        </tbody>
+      </table>
+      <table class="table table-bordered">
+        <thead bgcolor="lightblue">
+          <tr>
+            <th>Sr.No</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Course</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let s of students; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.age }}</td>
+            <td>{{ s.city }}</td>
+            <td>{{ s.course }}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <hr>
+      <table class="table table-bordered">
+        <thead bgcolor="lightgreen">
+          <tr>
+            <th>Sr.No</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Role</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let e of employees; let j = index">
+            <td>{{ j + 1 }}</td>
+            <td>{{ e.name }}</td>
+            <td>{{ e.age }}</td>
+            <td>{{ e.city }}</td>
+            <td>{{ e.role }}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <hr>
+      <table class="table table-bordered">
+        <thead bgcolor="lightyellow">
+          <tr>
+            <th>Sr.No</th>
+            <th>Name</th>
+            <th>Brand</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let p of products; let k = index">
+            <td>{{ k + 1 }}</td>
+            <td>{{ p.productName}}</td>
+            <td>{{ p.brand}}</td>
+            <td>{{ p.price }}</td>
+            <td>{{ p.stock}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>        
+      </table>
+      <hr>
+      <table class="table table-bordered">
+        <thead bgcolor="lightgray">
+          <tr>
+            <th>Sr.No</th>
+            <th>Title</th>
+            <th>Director</th>
+            <th>Year</th>
+            <th>Rating</th>
+            <th>Genre</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let m of movies; let l = index">
+            <td>{{ l + 1 }}</td>
+            <td>{{ m.movieName}}</td>
+            <td>{{ m.director}}</td>
+            <td>{{ m.year }}</td>
+            <td>{{ m.rating}}</td>
+            <td>{{ m.genre}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>        
+      </table>
+      <hr>
+      <table class="table table-bordered">
+        <thead bgcolor="lightcoral">
+          <tr>
+            <th>Sr.No</th>
+            <th>Country Name</th>
+            <th>Capital</th>
+            <th>Currency</th>
+            <th>Population</th>
+            <th>Continent</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let c of countries1; let m = index">
+            <td>{{ m + 1 }}</td>
+            <td>{{ c.country}}</td>
+            <td>{{ c.capital}}</td>
+            <td>{{ c.currency }}</td>
+            <td>{{ c.population }}</td>
+            <td>{{ c.continent}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <table class="table table-bordered">
+        <thead bgcolor="lightpink">
+          <tr>
+            <th>Sr.No</th>
+            <th>City Name</th>
+            <th>State</th>
+            <th>Population</th>
+            <th>Pincode</th>
+            <th>Country</th>
+            <th>Edit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let ci of cities1; let n = index">
+            <td>{{ n + 1 }}</td>
+            <td>{{ ci.city}}</td>
+            <td>{{ ci.state}}</td>
+            <td>{{ ci.population }}</td>
+            <td>{{ ci.pincode }}</td>
+            <td>{{ ci.country}}</td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary"> 
+            <mat-icon>edit_square</mat-icon>
+            </button>
+            </td>
+            <td class="text-center">
+            <button mat-mini-fab color="primary">
+            <mat-icon>delete</mat-icon>
+            </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <hr>
+
+
+
+      <ul class="list-group">
+        <h1 class="text-center bg-primary text-white">Fruit List</h1>
+        <li *ngFor="let fruit of fruits"
+        class="list-group-item">
+        {{ fruit }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4">
+        <h1 class="text-center bg-success text-white">Color List</h1>
+        <li *ngFor="let color of colors"
+        class="list-group-item">
+        {{ color }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4">
+        <h1 class="text-center bg-danger text-white">Country List</h1>
+        <li *ngFor="let country of countries"
+        class="list-group-item">
+        {{ country }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4">
+        <h1 class="text-center bg-info text-white">City List</h1>
+        <li *ngFor="let city of cities"
+        class="list-group-item">
+        {{ city }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4">
+        <h1 class="text-center bg-secondary text-white">Animal List</h1>
+        <li *ngFor="let animal of animals"
+        class="list-group-item">
+        {{ animal }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4 mb-4">
+        <h1 class="text-center bg-light text-dark">Days List</h1>
+        <li *ngFor="let day of days"
+        class="list-group-item">
+        {{ day }}</li>
+      </ul>
+      <hr>
+      <ul>
+        <h1 class="text-center bg-primary text-white">Month List</h1>
+        <li *ngFor="let month of months"
+        class="list-group-item">
+        {{ month }}</li>
+      </ul>
+      <hr>
+      <ul>
+        <h1 class="text-center bg-primary text-white">Seasons List</h1>
+        <li *ngFor="let season of seasons"
+        class="list-group-item">
+        {{ season }}</li>
+      </ul>
+      <hr>
+      <ul class="list-group mt-4">
+        <h1 class="text-center bg-dark text-white">Sport List</h1>
+        <li *ngFor="let sport of sports"
+        class="list-group-item">
+        {{ sport }}</li>
+      </ul>
+      <hr>
+      <ul>
+        <h1 class="text-center bg-success text-white">Language List</h1>
+        <li *ngFor="let language of languages"
+        class="list-group-item">
+        {{ language }}</li>
+      </ul>
+    </div>
+  </div>
+</div>
